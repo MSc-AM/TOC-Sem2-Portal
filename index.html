@@ -1651,87 +1651,299 @@
       "lastUpdated": "Dec 18, 2026",
       "adminPassword": "admin",
       "units": [
-        {
-          "id": 1,
-          "num": "01",
-          "title": "Finite Automata & Regular Languages",
-          "weight": "20%",
-          "dot": "#3b82f6",
-          "topics": [
-            { "id": "u1-1", "code": "1.1", "title": "Alphabets, Strings, Languages & Chomsky Hierarchy", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u1-2", "code": "1.2", "title": "Deterministic Finite Automata (DFA)", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u1-3", "code": "1.3", "title": "Non-Deterministic Finite Automata (NFA) & ε-NFA", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u1-4", "code": "1.4", "title": "Equivalence of NFA & DFA (Subset Construction)", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u1-5", "code": "1.5", "title": "Regular Expressions & Arden's Theorem", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" }
-          ]
-        },
-        {
-          "id": 2,
-          "num": "02",
-          "title": "Properties of Regular Sets & CFGs",
-          "weight": "20%",
-          "dot": "#10b981",
-          "topics": [
-            { "id": "u2-1", "code": "2.1", "title": "Pumping Lemma for Regular Languages", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u2-2", "code": "2.2", "title": "Closure Properties & DFA Minimization (Myhill-Nerode)", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u2-3", "code": "2.3", "title": "Context-Free Grammars (CFG) & Parse Trees", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u2-4", "code": "2.4", "title": "Simplification & Normal Forms (CNF & GNF)", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" }
-          ]
-        },
-        {
-          "id": 3,
-          "num": "03",
-          "title": "Pushdown Automata & CFLs",
-          "weight": "20%",
-          "dot": "#8b5cf6",
-          "topics": [
-            { "id": "u3-1", "code": "3.1", "title": "Pushdown Automata (PDA) & Acceptance Modes", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u3-2", "code": "3.2", "title": "Equivalence of PDA and Context-Free Languages", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u3-3", "code": "3.3", "title": "Pumping Lemma for Context-Free Languages", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u3-4", "code": "3.4", "title": "Closure & Decision Properties of CFLs", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" }
-          ]
-        },
-        {
-          "id": 4,
-          "num": "04",
-          "title": "Turing Machines & Computability",
-          "weight": "20%",
-          "dot": "#f59e0b",
-          "topics": [
-            { "id": "u4-1", "code": "4.1", "title": "Standard Turing Machine & Church-Turing Thesis", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u4-2", "code": "4.2", "title": "Variations of Turing Machines (Multi-tape, NDTM)", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u4-3", "code": "4.3", "title": "Universal Turing Machine & Linear Bounded Automata", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u4-4", "code": "4.4", "title": "Recursive & Recursively Enumerable Languages", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" }
-          ]
-        },
-        {
-          "id": 5,
-          "num": "05",
-          "title": "Decidability & Complexity",
-          "weight": "20%",
-          "dot": "#f43f5e",
-          "topics": [
-            { "id": "u5-1", "code": "5.1", "title": "Halting Problem & Undecidability (Diagonalization)", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u5-2", "code": "5.2", "title": "Reducibility, Rice's Theorem & PCP", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u5-3", "code": "5.3", "title": "Time & Space Complexity Classes (P & NP)", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" },
-            { "id": "u5-4", "code": "5.4", "title": "NP-Completeness & Cook-Levin Theorem", "taught": false, "notesUrl": "", "downloadUrl": "", "meta": "" }
-          ]
-        }
+            {
+                  "id": 1,
+                  "num": "01",
+                  "title": "Finite Automata & Regular Languages",
+                  "weight": "20%",
+                  "dot": "#3b82f6",
+                  "topics": [
+                        {
+                              "id": "u1-1",
+                              "code": "1.1",
+                              "title": "Alphabets, Strings, Languages & Chomsky Hierarchy",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u1-2",
+                              "code": "1.2",
+                              "title": "Deterministic Finite Automata (DFA)",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u1-3",
+                              "code": "1.3",
+                              "title": "Non-Deterministic Finite Automata (NFA) & ε-NFA",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u1-4",
+                              "code": "1.4",
+                              "title": "Equivalence of NFA & DFA (Subset Construction)",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u1-5",
+                              "code": "1.5",
+                              "title": "Regular Expressions & Arden's Theorem",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        }
+                  ]
+            },
+            {
+                  "id": 2,
+                  "num": "02",
+                  "title": "Properties of Regular Sets & CFGs",
+                  "weight": "20%",
+                  "dot": "#10b981",
+                  "topics": [
+                        {
+                              "id": "u2-1",
+                              "code": "2.1",
+                              "title": "Pumping Lemma for Regular Languages",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u2-2",
+                              "code": "2.2",
+                              "title": "Closure Properties & DFA Minimization (Myhill-Nerode)",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u2-3",
+                              "code": "2.3",
+                              "title": "Context-Free Grammars (CFG) & Parse Trees",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u2-4",
+                              "code": "2.4",
+                              "title": "Simplification & Normal Forms (CNF & GNF)",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        }
+                  ]
+            },
+            {
+                  "id": 3,
+                  "num": "03",
+                  "title": "Pushdown Automata & CFLs",
+                  "weight": "20%",
+                  "dot": "#8b5cf6",
+                  "topics": [
+                        {
+                              "id": "u3-1",
+                              "code": "3.1",
+                              "title": "Pushdown Automata (PDA) & Acceptance Modes",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u3-2",
+                              "code": "3.2",
+                              "title": "Equivalence of PDA and Context-Free Languages",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u3-3",
+                              "code": "3.3",
+                              "title": "Pumping Lemma for Context-Free Languages",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u3-4",
+                              "code": "3.4",
+                              "title": "Closure & Decision Properties of CFLs",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        }
+                  ]
+            },
+            {
+                  "id": 4,
+                  "num": "04",
+                  "title": "Turing Machines & Computability",
+                  "weight": "20%",
+                  "dot": "#f59e0b",
+                  "topics": [
+                        {
+                              "id": "u4-1",
+                              "code": "4.1",
+                              "title": "Standard Turing Machine & Church-Turing Thesis",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u4-2",
+                              "code": "4.2",
+                              "title": "Variations of Turing Machines (Multi-tape, NDTM)",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u4-3",
+                              "code": "4.3",
+                              "title": "Universal Turing Machine & Linear Bounded Automata",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u4-4",
+                              "code": "4.4",
+                              "title": "Recursive & Recursively Enumerable Languages",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        }
+                  ]
+            },
+            {
+                  "id": 5,
+                  "num": "05",
+                  "title": "Decidability & Complexity",
+                  "weight": "20%",
+                  "dot": "#f43f5e",
+                  "topics": [
+                        {
+                              "id": "u5-1",
+                              "code": "5.1",
+                              "title": "Halting Problem & Undecidability (Diagonalization)",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u5-2",
+                              "code": "5.2",
+                              "title": "Reducibility, Rice's Theorem & PCP",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u5-3",
+                              "code": "5.3",
+                              "title": "Time & Space Complexity Classes (P & NP)",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        },
+                        {
+                              "id": "u5-4",
+                              "code": "5.4",
+                              "title": "NP-Completeness & Cook-Levin Theorem",
+                              "taught": false,
+                              "notesUrl": "",
+                              "downloadUrl": "",
+                              "meta": ""
+                        }
+                  ]
+            }
       ],
       "packs": [
-        { "id": "pack-syllabus", "title": "Official Syllabus", "sub": "View 5-Unit Outline", "icon": "📘", "url": "" },
-        { "id": "pack-formulas", "title": "Formula Sheet", "sub": "Quick Exam Reference", "icon": "🧾", "url": "" },
-        { "id": "pack-papers", "title": "Past Papers", "sub": "Previous Question Banks", "icon": "📄", "url": "" },
-        { "id": "pack-practice", "title": "Problem Sets", "sub": "Tutorials & Exercises", "icon": "✏️", "url": "" }
+            {
+                  "id": "pack-syllabus",
+                  "title": "Official Syllabus",
+                  "sub": "View 5-Unit Outline",
+                  "icon": "📘",
+                  "url": ""
+            },
+            {
+                  "id": "pack-formulas",
+                  "title": "Formula Sheet",
+                  "sub": "Quick Exam Reference",
+                  "icon": "🧾",
+                  "url": ""
+            },
+            {
+                  "id": "pack-papers",
+                  "title": "Past Papers",
+                  "sub": "Previous Question Banks",
+                  "icon": "📄",
+                  "url": ""
+            },
+            {
+                  "id": "pack-practice",
+                  "title": "Problem Sets",
+                  "sub": "Tutorials & Exercises",
+                  "icon": "✏️",
+                  "url": ""
+            }
       ],
       "books": [
-        { "title": "Introduction to Automata Theory, Languages, and Computation", "author": "J. E. Hopcroft, R. Motwani & J. D. Ullman", "publisher": "Pearson Education" },
-        { "title": "Introduction to the Theory of Computation", "author": "Michael Sipser", "publisher": "Cengage Learning" },
-        { "title": "An Introduction to Formal Languages and Automata", "author": "Peter Linz", "publisher": "Jones & Bartlett" },
-        { "title": "Introduction to Languages and the Theory of Computation", "author": "John C. Martin", "publisher": "McGraw-Hill" },
-        { "title": "Automata and Computability", "author": "Dexter C. Kozen", "publisher": "Springer" }
+            {
+                  "title": "Introduction to Automata Theory, Languages, and Computation",
+                  "author": "J. E. Hopcroft, R. Motwani & J. D. Ullman",
+                  "publisher": "Pearson Education"
+            },
+            {
+                  "title": "Introduction to the Theory of Computation",
+                  "author": "Michael Sipser",
+                  "publisher": "Cengage Learning"
+            },
+            {
+                  "title": "An Introduction to Formal Languages and Automata",
+                  "author": "Peter Linz",
+                  "publisher": "Jones & Bartlett"
+            },
+            {
+                  "title": "Introduction to Languages and the Theory of Computation",
+                  "author": "John C. Martin",
+                  "publisher": "McGraw-Hill"
+            },
+            {
+                  "title": "Automata and Computability",
+                  "author": "Dexter C. Kozen",
+                  "publisher": "Springer"
+            }
       ]
-    };
+};
     /*__CONFIG_END__*/
 
     (function () {
